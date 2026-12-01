@@ -651,7 +651,13 @@ button:focus-visible {
   white-space: nowrap;
 }
 
-.thesis-block h3 {
+.library-item + .library-item {
+  margin-top: 26px;
+  border-top: 1px solid var(--line);
+  padding-top: 24px;
+}
+
+.thesis-block h4 {
   margin: 18px 0 10px;
   font-family: Georgia, "Times New Roman", "Songti SC", serif;
   font-size: 20px;
@@ -862,3 +868,4 @@ button:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
